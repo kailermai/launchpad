@@ -17,13 +17,13 @@
     "package:ci": "electron-builder --win --config electron-builder.yml --publish never"
   },
   "dependencies": {
-    "sql.js": "^1.13.0"
+    "sql.js": "^1.17.0"
   },
   "devDependencies": {
     "@types/node": "^22.15.0",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
-    "@types/sql.js": "^1.4.9",
+    "@types/sql.js": "^1.16.1",
     "@vitejs/plugin-react": "^4.5.0",
     "electron": "^37.0.0",
     "electron-builder": "^26.0.0",
